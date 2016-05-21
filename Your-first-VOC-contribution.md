@@ -5,7 +5,7 @@ Imposter syndrome
 
 There may be a little voice inside your head that is telling you that you're not ready; that you need to do one more tutorial; that you aren't ready to be an open source contributor. After all, you're just a beginner. What could you *possibly* offer a project like this one?
 
-I assure you - the little voice in your head is wrong. If you can write code *at all*, you can contribute to open source.
+I assure you - the little voice in your head is wrong. If you can write code *at all*, you can contribute code to open source.
 
 You're not the first person to have those thoughts, either. Even the members of the core team of this project have these thoughts from time to time. It's called "imposter syndrome", and it's a really common problem. The good news is - we're here to help you get over it.
 
