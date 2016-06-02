@@ -35,11 +35,9 @@ In the following instructions, I’m going to assume you’re familiar with Gith
 
 I’m also going to assume that you’re interested in contributing code; if your interests/skills are elsewhere (e.g., testing, documentation), let me know, and I can make some other suggestions.
 
-Before you make your first contribution, I’d suggest taking VOC for a spin. Write a short Python program (a quick "hello world" app), use VOC to compile it to a class file, and then run it under Java. The instructions on the project page *should* be enough, with one exception: instead of running “pip install voc”, I’d suggest forking the project on Github, checking out that fork, and then running `pip install -e .` from the root directory. That will mean you’ll have the most recent version of the code, and you’ll have a Github repository ready to work in, too.
+Before you make your first contribution, I’d suggest taking VOC for a spin. The instructions in the [getting started guide](https://voc.readthedocs.io/en/latest/intro/getting-started.html) should be enough to get going. If you get stuck, let me know and I’ll help you out. And if you get stuck, that will also point to your first contribution - work out what instructions would have made you not get stuck, and contribute an update to the README.
 
-If you get stuck, let me know and I’ll help you out. And if you get stuck, that will also point to your first contribution - work out what instructions would have made you *not* get stuck, and contribute an update to the README.
-
-Once you’ve got VOC working, you’ll be ready to make your first code contribution. 
+Once you’ve got VOC working, you’ll be ready to make your first code contribution. The [contribution guide](https://voc.readthedocs.io/en/latest/internals/contributing.html) will guide you through the process of setting up your development environment. Work through that guide until you can run the VOC test suite - once you've been able to run the test suite without any failures, you're ready to add some new code to the VOC codebase.
 
 In order to make Java bytecode behave like Python, VOC needs to implement all the eccentricities of Python behaviour. For example, Python allows you to multiply a string by an integer, resulting in a duplicated string (e.g., “foo” * 3 => “foofoofoo”). This *isn’t* legal Java, however; so we need to provide a Java library that implements this beheavior.
 
