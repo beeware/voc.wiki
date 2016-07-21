@@ -43,7 +43,7 @@ In order to make Java bytecode behave like Python, VOC needs to implement all th
 
 That particular example (string times number) is already implemented - see:
 
-https://github.com/pybee/voc/blob/master/python/common/org/python/types/Str.java#L283
+https://github.com/pybee/voc/blob/master/python/common/org/python/types/Str.java#L309
 
 This implements `__mul__()` (the Python multiplication method) on a “Str” object. It’s implemented in Java, but it implements Python behavior.
 
