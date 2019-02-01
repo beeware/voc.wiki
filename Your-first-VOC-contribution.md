@@ -1,6 +1,7 @@
 ### The new version of wiki is moved [here](https://pybee.org/contributing/how/first-time/what/voc/) 
 
-##########################################################################################################################
+***
+
 So you want to contribute to an Open Source project, but you don't know how? No problem - VOC is a great place to start.
 
 Imposter syndrome
